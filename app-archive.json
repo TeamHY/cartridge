@@ -1,20 +1,20 @@
 {
-  "description": "Isaac Mod Preset Manager",
-  "appName": "Cartridge",
   "items": [
     {
-      "version": "4.37.0",
+      "date": "2026-12-26",
+      "version": "4.37.1",
+      "platform": "windows",
+      "shortVersion": 43701,
+      "url": "https://teamhy.github.io/cartridge/4.37.1+43701-windows",
+      "mandatory": true,
       "changes": [
         {
-          "type": "feat",
-          "message": "프리셋 관련 단축키 추가"
+          "type": "fix",
+          "message": "단축키로 선택한 프리셋이 보이도록 목록 스크롤"
         }
-      ],
-      "shortVersion": 43700,
-      "url": "https://teamhy.github.io/cartridge/4.37.0+43700-windows",
-      "date": "2026-12-08",
-      "mandatory": true,
-      "platform": "windows"
+      ]
     }
-  ]
+  ],
+  "appName": "Cartridge",
+  "description": "Isaac Mod Preset Manager"
 }
